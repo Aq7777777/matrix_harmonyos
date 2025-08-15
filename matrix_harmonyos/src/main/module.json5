@@ -1,0 +1,9 @@
+{
+  "module": {
+    "name": "matrix_harmonyos",
+    "type": "har",
+    "deviceTypes": [
+      "default"
+    ]
+  }
+}
