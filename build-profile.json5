@@ -1,6 +1,20 @@
 {
   "app": {
-    "signingConfigs": [],
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\柒颜\\.ohos\\config\\default_MyApplication_1_nJj0IdaAuvUkO-RFD2vZk754VgvK3XftTH1HHriw8zE=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B90ED89F8F6BCDDD4EA52F7536188A4A50FCCF2031AA73B80FB494010EF70D2771C6E838920D973",
+          "profile": "C:\\Users\\柒颜\\.ohos\\config\\default_MyApplication_1_nJj0IdaAuvUkO-RFD2vZk754VgvK3XftTH1HHriw8zE=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\柒颜\\.ohos\\config\\default_MyApplication_1_nJj0IdaAuvUkO-RFD2vZk754VgvK3XftTH1HHriw8zE=.p12",
+          "storePassword": "0000001BED9095D404639B377AAD25F81FF270EB464065C54E13C351CB848BB068DA9F67D0CCDFA62717D0"
+        }
+      }
+    ],
     "products": [
       {
         "name": "default",
