@@ -1,0 +1,32 @@
+{
+  "modulePathMap": {
+    "entry": "F:\\Project_cases_hexin\\MyApplication_1\\entry",
+    "matrix_harmonyos": "F:\\Project_cases_hexin\\MyApplication_1\\matrix_harmonyos"
+  },
+  "compileMode": "esmodule",
+  "projectRootPath": "F:\\Project_cases_hexin\\MyApplication_1",
+  "nodeModulesPath": "F:\\Project_cases_hexin\\MyApplication_1\\matrix_harmonyos\\build\\default\\intermediates\\loader_out\\default\\node_modules",
+  "byteCodeHarInfo": {},
+  "declarationEntry": [],
+  "moduleName": "matrix_harmonyos",
+  "hspNameOhmMap": {},
+  "harNameOhmMap": {},
+  "packageManagerType": "ohpm",
+  "compileEntry": [
+    "F:\\Project_cases_hexin\\MyApplication_1\\matrix_harmonyos\\src\\main\\ets\\components\\MainPage.ets",
+    "F:\\Project_cases_hexin\\MyApplication_1\\matrix_harmonyos\\src\\main\\ets\\matrix\\Matrix.ets",
+    "F:\\Project_cases_hexin\\MyApplication_1\\matrix_harmonyos\\src\\main\\ets\\matrix\\MatrixBuilder.ets",
+    "F:\\Project_cases_hexin\\MyApplication_1\\matrix_harmonyos\\src\\main\\ets\\matrix\\MatrixIssue.ets",
+    "F:\\Project_cases_hexin\\MyApplication_1\\matrix_harmonyos\\src\\main\\ets\\matrix\\MatrixPluginListener.ets",
+    "F:\\Project_cases_hexin\\MyApplication_1\\matrix_harmonyos\\src\\main\\ets\\matrix\\MatrixPluginProtocol.ets",
+    "F:\\Project_cases_hexin\\MyApplication_1\\matrix_harmonyos\\src\\main\\ets\\matrix\\plugins\\FpsMonitorPlugin.ets",
+    "F:\\Project_cases_hexin\\MyApplication_1\\matrix_harmonyos\\src\\main\\ets\\matrix\\plugins\\MemoryMonitorPlugin.ets",
+    "F:\\Project_cases_hexin\\MyApplication_1\\matrix_harmonyos\\build\\default\\generated\\profile\\default\\ModuleInfo.ts"
+  ],
+  "otherCompileFiles": [],
+  "dynamicImportLibInfo": {},
+  "routerMap": [],
+  "hspResourcesMap": {},
+  "updateVersionInfo": {},
+  "byteCodeHar": true
+}
